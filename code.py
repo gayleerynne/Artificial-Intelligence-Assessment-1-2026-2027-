@@ -1,6 +1,3 @@
-# The structure of this script was drafted with help from Claude (Anthropic, 2026). 
-# It was reviewed after, ensuring that the process and reasons for decisions made were explainable and practical.
-
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
